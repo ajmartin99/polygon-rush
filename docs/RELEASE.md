@@ -122,6 +122,8 @@ The `site/` folder is the Soft-Game Brothers website: the studio page, the Polyg
 
 Every push to `main` that changes `site/` redeploys it. Edit `site/polygon-rush/privacy/index.html` and `src/meta/legal.ts` together so the web and in-app policies match.
 
+**HUSS HUSS HUSS** (from the jank-factory repo) has its page in `site/huss/` and its privacy policy in `site/privacy/huss/` (`https://softgamebros.com/privacy/huss/`, the URL used in AdMob and the store listing). To turn on the store buttons, open `site/huss/index.html`, paste the URLs into `HUSS_LINKS` near the top, and push to `main`. Empty entries show "Coming soon". `site/privacy/` lists every policy.
+
 **AdMob:** `site/app-ads.txt` lists the Soft-Game Brothers publisher id (`pub-8916807186236706`) and is served at `https://softgamebros.com/app-ads.txt`. Set the Play listing's website to `https://softgamebros.com` so AdMob can find it (it checks within about a day). If AdMob ever shows a different line, copy that one into the file.
 
 **Email:** Cloudflare → softgamebros.com → Email → Email Routing forwards `polygonrush@`, `privacy@` and `safety@` to the owner's inbox.

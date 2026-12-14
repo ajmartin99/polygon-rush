@@ -660,3 +660,299 @@ a.app:hover {
   background: transparent;
   border-style: dashed;
 }
+
+/* ---------- PECKED page (html.pecked): bread vs pigeons, park palette.
+   Fonts are self-hosted (OFL) so this page makes no third-party requests. */
+@font-face {
+  font-family: 'Bagel Fat One';
+  src: url('/assets/fonts/bagel-fat-one-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Rubik';
+  src: url('/assets/fonts/rubik-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Rubik';
+  src: url('/assets/fonts/rubik-latin-500-normal.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Rubik';
+  src: url('/assets/fonts/rubik-latin-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+.pecked {
+  --bg: #1d2a1f;
+  --bg-2: #263628;
+  --card: #2d4130;
+  --line: #476249;
+  --ink: #fff8ec;
+  --soft: #d6dfcb;
+  --yellow: #ffb83f;
+  --mint: #8fd26a;
+  --pink: #7fb4e6;
+  --display: 'Bagel Fat One', 'Fredoka', 'Trebuchet MS', system-ui, sans-serif;
+  --body: 'Rubik', 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.pecked body {
+  background:
+    radial-gradient(52rem 28rem at 88% -10%, rgba(127, 180, 230, 0.28) 0%, transparent 62%),
+    radial-gradient(42rem 30rem at 0% 100%, rgba(255, 184, 63, 0.14) 0%, transparent 66%),
+    #1d2a1f;
+}
+
+.pecked h1 {
+  color: #ffc766;
+  text-shadow: 3px 3px 0 #5a3410;
+  letter-spacing: 0.01em;
+}
+
+.pecked .btn {
+  color: #3a2200;
+  box-shadow: 0 4px 0 #b97b12;
+}
+
+.pecked .btn.ghost {
+  color: var(--ink);
+  box-shadow: 0 4px 0 #101a12;
+}
+
+.pecked .btn.soon {
+  color: var(--soft);
+  box-shadow: none;
+}
+
+.pecked .app-hero img {
+  border-radius: 28px;
+}
+
+.pecked .steps b::before {
+  color: var(--yellow);
+}
+
+.pecked .hero-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 22px;
+  border: 3px solid #5a3410;
+  box-shadow: 0 14px 44px rgba(0, 0, 0, 0.4);
+}
+
+.pecked .two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.pecked .two img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.pecked .teams {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.pecked .team {
+  padding: 18px;
+  border-radius: 18px;
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  color: var(--soft);
+}
+
+.pecked .team h3 {
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+
+.pecked .team.bread h3 {
+  color: #ffc766;
+}
+
+.pecked .team.pigeon h3 {
+  color: #a9cdf0;
+}
+
+.pecked table.tiers {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--soft);
+  background: var(--bg-2);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.pecked table.tiers th,
+.pecked table.tiers td {
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+.pecked table.tiers th {
+  color: var(--ink);
+  background: var(--card);
+}
+
+.pecked .status {
+  display: grid;
+  gap: 8px;
+}
+
+.pecked .status ul {
+  margin: 0;
+  padding-left: 1.2em;
+  color: var(--soft);
+}
+
+/* Demo tester sign-up form */
+.pecked form.signup {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border-radius: 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+
+.pecked form.signup .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.pecked form.signup label,
+.pecked form.signup legend {
+  display: grid;
+  gap: 6px;
+  font-weight: 700;
+  color: var(--ink);
+  padding: 0;
+}
+
+.pecked form.signup fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.pecked form.signup .checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.pecked form.signup .checks label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  color: var(--soft);
+}
+
+.pecked form.signup input[type='text'],
+.pecked form.signup input[type='email'],
+.pecked form.signup textarea,
+.pecked form.signup select {
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: #172218;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.pecked form.signup input:focus-visible,
+.pecked form.signup textarea:focus-visible,
+.pecked form.signup select:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 1px;
+}
+
+.pecked form.signup .hint {
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: var(--soft);
+}
+
+.pecked .signup-out {
+  display: none;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--bg-2);
+  border: 1px dashed var(--yellow);
+  color: var(--soft);
+}
+
+.pecked .signup-out.show {
+  display: grid;
+  gap: 10px;
+}
+
+.pecked .signup-out textarea {
+  width: 100%;
+  min-height: 9em;
+  font: inherit;
+  color: var(--ink);
+  background: #172218;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.pecked .hp {
+  position: absolute;
+  left: -9999px;
+}
+
+@media (max-width: 720px) {
+  .pecked .two,
+  .pecked form.signup .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pecked .two.gus {
+  grid-template-columns: minmax(180px, 280px) 1fr;
+}
+
+.pecked form.signup label.agree {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: 500;
+  color: var(--soft);
+}
+
+.pecked form.signup label.agree input {
+  margin-top: 4px;
+  flex: none;
+}
+
+@media (max-width: 720px) {
+  .pecked .two.gus {
+    grid-template-columns: 1fr;
+  }
+  .pecked .two.gus img {
+    max-width: 240px;
+  }
+}
